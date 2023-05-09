@@ -1,3 +1,5 @@
+<img src="https://github.com/jsnicholas/LaborHub/blob/main/assets/wiki/dashboard-1.png" width=800px" />
+
 LaborHub currently provides the following features:
 
 ## Dues Management
@@ -5,4 +7,4 @@ LaborHub currently provides the following features:
 - Pay dues via secure Paypal transfer by clicking the "Pay Dues" button in the navigation bar
 
 ## Representative Information
-- See who your regional union representative is
+- Identify your union representative
