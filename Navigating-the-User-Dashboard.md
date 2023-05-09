@@ -1,4 +1,4 @@
-<img src="https://github.com/jsnicholas/LaborHub/blob/main/assets/wiki/dashboard-1.png" width=800px" />
+<img src="https://github.com/jsnicholas/LaborHub/blob/main/assets/wiki/dashboard-1.png" width="800px">
 
 LaborHub currently provides the following features:
 
